@@ -4,11 +4,11 @@
     "slug": "lifetime",
     "version": "1.0.1",
     "orientation": "default",
-    "icon": "./assets/logoIos.png",
+    "icon": "./assets/logoAndroid.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/logoIos.png",
+      "image": "./assets/logoAndroid.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
@@ -37,7 +37,7 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/logoIos.png",
+        "foregroundImage": "./assets/logoAndroid.png",
         "backgroundColor": "#ffffff"
       },
       "package": "com.fdsufhsygfuwee.fsufgsygegufe",
@@ -46,7 +46,7 @@
       ]
     },
     "web": {
-      "favicon": "./assets/logoIos.png"
+      "favicon": "./assets/logoAndroid.png"
     },
     "plugins": [
       [
